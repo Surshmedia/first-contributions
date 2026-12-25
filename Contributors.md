@@ -10417,3 +10417,5 @@ Learning to open source
 [Devanshi](https://github.com/Devanshi404)-Hello! Merry Christmas.
 [Het](https://github.com/Het-Developer) -Hello! Merry Christmas and my first open source contribution
 - [Danish Ahmad](https://github.com/danishcodepy) - My open-source journey starts here
+- https://github.com/Surshmedia/first-contributions - My first project
+- 
